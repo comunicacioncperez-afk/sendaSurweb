@@ -1,0 +1,38 @@
+# WordPress sensitive files
+wp-config.php
+.env
+.env.*
+
+# Debug logs
+wp-content/debug.log
+*.log
+error_log
+
+# Uploads (large media files)
+wp-content/uploads/
+
+# Cache and backup
+wp-content/cache/
+wp-content/backup*/
+wp-content/upgrade/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Node
+node_modules/
+
+# Compiled
+*.map
+
+# Temp files
+/tmp/

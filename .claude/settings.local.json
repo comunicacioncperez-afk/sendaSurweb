@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(du:*)",
+      "Bash(test:*)",
+      "mcp__claude_ai_senda_sur_web__mcp_ping",
+      "mcp__claude_ai_senda_sur_web__wp_list_plugins",
+      "mcp__claude_ai_senda_sur_web__wp_get_post_types",
+      "mcp__claude_ai_senda_sur_web__wp_get_posts",
+      "mcp__claude_ai_senda_sur_web__wp_get_option",
+      "mcp__claude_ai_senda_sur_web__wp_count_posts",
+      "mcp__claude_ai_senda_sur_web__wp_get_taxonomies",
+      "mcp__claude_ai_senda_sur_web__wp_get_post",
+      "mcp__claude_ai_senda_sur_web__wp_delete_post",
+      "mcp__claude_ai_senda_sur_web__wp_update_post",
+      "mcp__claude_ai_senda_sur_web__wp_update_option",
+      "Bash(zip:*)",
+      "mcp__claude_ai_senda_sur_web__wp_create_post",
+      "Bash(php --version:*)",
+      "Bash(dpkg:*)",
+      "Bash(wp:*)",
+      "Bash(ls:*)",
+      "mcp__claude_ai_senda_sur_web__wp_get_terms",
+      "Bash(php:*)",
+      "Bash(mysql:*)",
+      "Bash(systemctl is-active:*)",
+      "Bash(apache2:*)",
+      "Bash(apt list:*)",
+      "Bash(docker:*)",
+      "Bash(docker compose:*)",
+      "Bash(curl:*)",
+      "Bash(fi)",
+      "Bash(python3:*)",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(snap list:*)",
+      "Bash(~/.local/bin/gh auth status:*)",
+      "Bash(git rm:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
